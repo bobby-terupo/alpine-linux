@@ -1,0 +1,15 @@
+# exclude files from all directories
+suckless/**/*.o
+suckless/**/*.diff
+suckless/**/*.patch
+suckless/**/*.orig
+suckless/**/*.rej
+suckless/**/config.h
+suckless/**/README
+suckless/**/patches/
+
+# exclude binaries
+suckless/dwm/dwm
+suckless/st/st
+suckless/dmenu/dmenu
+suckless/dmenu/stest
