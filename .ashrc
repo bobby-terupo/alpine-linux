@@ -1,0 +1,6 @@
+# command prompt
+PS1='\u@\h:\w $ '
+
+# custom commands and aliases
+set -o vi
+alias cls='clear'
